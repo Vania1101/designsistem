@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface": "#faf8ff",
+                      "secondary-fixed": "#ffd8e8",
+                      "surface-container": "#ededfa",
+                      "inverse-on-surface": "#f0f0fd",
+                      "surface-bright": "#faf8ff",
+                      "tertiary": "#2e584c",
+                      "primary-fixed-dim": "#b6c4ff",
+                      "surface-tint": "#004ee7",
+                      "tertiary-fixed": "#beecdb",
+                      "on-error": "#ffffff",
+                      "on-primary-container": "#e5e8ff",
+                      "on-background": "#191b25",
+                      "tertiary-container": "#467163",
+                      "on-surface": "#191b25",
+                      "error": "#ba1a1a",
+                      "secondary-fixed-dim": "#fab1d4",
+                      "on-primary-fixed-variant": "#003ab2",
+                      "error-container": "#ffdad6",
+                      "surface-container-low": "#f3f2ff",
+                      "primary": "#0043c8",
+                      "secondary": "#864c6a",
+                      "surface-container-lowest": "#ffffff",
+                      "outline-variant": "#c3c5d9",
+                      "primary-container": "#0057ff",
+                      "on-primary": "#ffffff",
+                      "on-secondary-container": "#7c4462",
+                      "secondary-container": "#ffb7da",
+                      "on-tertiary-fixed": "#002018",
+                      "surface-variant": "#e1e1ef",
+                      "tertiary-fixed-dim": "#a3d0c0",
+                      "on-tertiary-fixed-variant": "#234e42",
+                      "outline": "#737688",
+                      "inverse-surface": "#2e303a",
+                      "surface-dim": "#d9d9e6",
+                      "surface-container-high": "#e7e7f5",
+                      "on-error-container": "#93000a",
+                      "on-secondary-fixed": "#370925",
+                      "on-secondary-fixed-variant": "#6b3552",
+                      "primary-fixed": "#dce1ff",
+                      "on-secondary": "#ffffff",
+                      "background": "#faf8ff",
+                      "surface-container-highest": "#e1e1ef",
+                      "on-primary-fixed": "#001550",
+                      "on-tertiary": "#ffffff",
+                      "on-surface-variant": "#434656",
+                      "on-tertiary-container": "#c5f3e2",
+                      "inverse-primary": "#b6c4ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "stack-xs": "4px",
+                      "grid-gap": "24px",
+                      "stack-sm": "8px",
+                      "stack-xl": "48px",
+                      "section-padding": "40px",
+                      "stack-lg": "24px",
+                      "stack-md": "16px",
+                      "container-padding-mobile": "20px",
+                      "max-width": "1200px"
+              },
+              "fontFamily": {
+                      "caption": ["Hanken Grotesk"],
+                      "emphasis": ["Hanken Grotesk"],
+                      "button": ["Hanken Grotesk"],
+                      "body": ["Hanken Grotesk"],
+                      "h1": ["Hanken Grotesk"],
+                      "h2": ["Hanken Grotesk"]
+              },
+              "fontSize": {
+                      "caption": ["12px", {"lineHeight": "15.6px", "fontWeight": "400"}],
+                      "emphasis": ["16px", {"lineHeight": "20.8px", "fontWeight": "600"}],
+                      "button": ["14px", {"lineHeight": "1", "fontWeight": "600"}],
+                      "body": ["15px", {"lineHeight": "19.5px", "fontWeight": "900"}],
+                      "h1": ["16px", {"lineHeight": "20.8px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                      "h2": ["20px", {"lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+              }
+            },
+          },
+        }
+      </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .portfolio-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .portfolio-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0px 12px 24px rgba(0, 0, 0, 0.12);
+        }
+        .blush-gradient {
+            background: linear-gradient(135deg, #FFB6D9 0%, #FFE0EC 100%);
+        }
+        .mint-gradient {
+            background: linear-gradient(135deg, #B8E6D5 0%, #D4F4E8 100%);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body">
+<!-- TopNavBar Shell -->
+<header class="bg-surface dark:bg-background border-b border-outline-variant dark:border-outline sticky top-0 z-50">
+<nav class="flex justify-between items-center max-w-[1200px] mx-auto px-container-mobile md:px-grid-gap h-20 w-full">
+<div class="font-h2 text-h2 font-bold text-on-background dark:text-surface-bright">STUDIO</div>
+<div class="hidden md:flex items-center space-x-stack-lg">
+<a class="font-h1 text-h1 text-primary dark:text-primary-fixed border-b-2 border-primary pb-1" href="#">Work</a>
+<a class="font-h1 text-h1 text-on-surface dark:text-on-surface-variant font-medium hover:text-primary dark:hover:text-primary-fixed transition-colors duration-300" href="#">Studio</a>
+<a class="font-h1 text-h1 text-on-surface dark:text-on-surface-variant font-medium hover:text-primary dark:hover:text-primary-fixed transition-colors duration-300" href="#">Journal</a>
+<a class="font-h1 text-h1 text-on-surface dark:text-on-surface-variant font-medium hover:text-primary dark:hover:text-primary-fixed transition-colors duration-300" href="#">Contact</a>
+</div>
+<button class="bg-primary-container text-on-primary rounded-full px-stack-lg py-stack-md font-button text-button hover:opacity-90 transition-opacity">
+                Hire Me
+            </button>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="max-w-[1200px] mx-auto px-container-mobile md:px-grid-gap py-stack-xl md:py-[120px] text-center">
+<h1 class="text-[48px] md:text-[80px] leading-[1.1] font-black text-on-background tracking-tighter mb-stack-lg">
+                Curating Digital Experiences
+            </h1>
+<p class="font-emphasis text-emphasis text-on-surface-variant max-w-[600px] mx-auto mb-stack-xl">
+                A multidisciplinary design studio focused on building high-end brand identities and digital products for industry leaders.
+            </p>
+<div class="flex justify-center gap-stack-md">
+<button class="bg-primary-container text-on-primary rounded-full px-stack-xl py-4 font-button text-button hover:bg-opacity-90 transition-all shadow-lg shadow-primary/20">
+                    View Portfolio
+                </button>
+</div>
+</section>
+<!-- Portfolio Grid Section -->
+<section class="max-w-[1200px] mx-auto px-container-mobile md:px-grid-gap py-section-padding">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-grid-gap">
+<!-- Portfolio Card 1 -->
+<div class="portfolio-card bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden shadow-[0px_2px_8px_rgba(0,0,0,0.08)]">
+<img class="w-full h-[280px] object-cover" data-alt="A clean and minimalist mobile application interface displayed on a high-end smartphone. The design features a pristine white background with sharp, vibrant blue typography and plenty of whitespace. The lighting is soft and natural, reflecting a modern studio environment with a sophisticated, professional atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVH1m_e599jDcD3W3NU0MaG9LO_4Y_gacWu_bXiulkahsYw3oVr2kiuSbe_GkU4dSYGssW0hfnTWk7bRfd6wVtA15vMAcyzrY5wNktLESavHvpYPvP95wpFv7iNCfLOjg2c-0m5k6UqQE56hYBc-j-Xm3Qgx8WX7zfRFPx4pCsWZAZow-DEPl95e1f1REI2eBs7O8YGL3RVq34kGBudd4MMvcjANZ_W7TiDcI_0J_8uywjhWZ1mqkMWOVW6Ffx-RUlKtU0mEqpzNQ"/>
+<div class="p-stack-lg">
+<span class="font-caption text-caption text-outline mb-stack-xs block">UI/UX DESIGN</span>
+<h3 class="font-h2 text-h2 text-on-surface mb-stack-sm">Lumina FinTech</h3>
+<p class="font-caption text-caption text-on-surface-variant">Revolutionizing digital banking for the next generation of investors.</p>
+</div>
+</div>
+<!-- Portfolio Card 2 -->
+<div class="portfolio-card bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden shadow-[0px_2px_8px_rgba(0,0,0,0.08)]">
+<img class="w-full h-[280px] object-cover" data-alt="A collection of beautifully designed brand stationary including business cards and letterheads arranged on a light gray surface. The branding features bold, monochromatic typography and a distinctive minimalist aesthetic. High-key lighting creates soft shadows, emphasizing the premium quality of the materials and the clean layout." src="https://lh3.googleusercontent.com/aida-public/AB6AXuADTXDjIpLwfI3Cse7T_OyxZ3125c2TsmFLBj_SjxuyFxKPosuEDZ_0DW-aUXEnEU-3q2nT632a2db5gvu-pZJuissgGYYT5Pwb3nG3Yxl0s5Cy5HQMjvX9NizB4hpQrz3g3xRCE5-qoXe2EA2tyfN7ZDB4B8iW--23e67VUtFDXv2ME7Hjpi_wPesxd_VpI2iwmBBy2Gb_yWshdsOzXuKL4Tewh4lnur4SleWIdFI64HJ11YuD-zPhz9vquBM3W4q74229wfNh-cc"/>
+<div class="p-stack-lg">
+<span class="font-caption text-caption text-outline mb-stack-xs block">BRANDING</span>
+<h3 class="font-h2 text-h2 text-on-surface mb-stack-sm">Aether Studio</h3>
+<p class="font-caption text-caption text-on-surface-variant">Defining the visual language for a sustainable fashion powerhouse.</p>
+</div>
+</div>
+<!-- Portfolio Card 3 -->
+<div class="portfolio-card bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden shadow-[0px_2px_8px_rgba(0,0,0,0.08)]">
+<img class="w-full h-[280px] object-cover" data-alt="A high-performance web development project displayed on a sleek laptop screen. The website showcases a complex yet clean layout with asymmetric elements and professional grid alignment. The environment is a bright, modern creative workspace with neutral tones and a focus on clarity and high-end digital execution." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5c-wHKynxjY1TS7Dhdoh7gDxie_89g4fowu5CQj86wLVyWSOtU_r9ySjgHokU48UqCgBerFN6zIWYIsjssV3_SMSX2gZ8bCWAtEpPNF0p5nIEghxudaXJa7tFemU3YyKf-QD0QgsVlXOWJc4Q-rkh0UhDrChbKG16DYXwJ1b9H41Sl4pxGOne6u4OhiNL6Mo2zFXJyrwKBOBstqDId2BeSxj0_19ZaVJ0Xzcvvz0pZKstzI4jl1R5Aar776DChedY5g50nYPvefU"/>
+<div class="p-stack-lg">
+<span class="font-caption text-caption text-outline mb-stack-xs block">DEVELOPMENT</span>
+<h3 class="font-h2 text-h2 text-on-surface mb-stack-sm">Nova Systems</h3>
+<p class="font-caption text-caption text-on-surface-variant">Building a scalable design system for global enterprise operations.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Accent Section 1: Blush Pink -->
+<section class="blush-gradient py-[80px] my-section-padding overflow-hidden">
+<div class="max-w-[1200px] mx-auto px-container-mobile md:px-grid-gap flex flex-col md:flex-row items-center justify-between gap-stack-xl">
+<div class="md:w-1/2">
+<h2 class="text-[40px] md:text-[56px] font-black text-on-background leading-tight mb-stack-lg">
+                        Design with Intention
+                    </h2>
+<p class="font-emphasis text-emphasis text-on-secondary-fixed-variant mb-stack-xl">
+                        We don't just make things look pretty. We build systems that solve real-world problems and drive measurable business growth through strategic visual communication.
+                    </p>
+<button class="bg-primary-container text-on-primary rounded-full px-stack-lg py-stack-md font-button text-button shadow-md">
+                        Our Process
+                    </button>
+</div>
+<div class="md:w-1/2">
+<img class="rounded-xl shadow-xl w-full h-[400px] object-cover" data-alt="A top-down view of a designer's desk featuring a sketchbook with geometric sketches and a modern digital tablet. The scene is bathed in warm, soft pink-toned light, creating a serene and creative atmosphere. Minimalist office accessories in white and metallic accents are neatly arranged, reinforcing the concept of intentional and organized design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5SKLD3n-4DdOm7VgYKURYdAQJAQo-G1ZMKXNGIJ2eFPs-LRip-euL1_-b5weEduuPalDrqaywruzbzD31jDF3K3BzeIyTiHD38gzYfRABxixn8n_a2nkYqXa53VOCmY4rZac1oPSVe6kant5QG_tF3M-scgMfBQza5cWG16lWRPhwj1QEbodKXmzRjzc_8ueNvYKfdwwp0wVL1SKPkYQDgL1r924tDoCOM1-7Or-T_l30XHDSKEVFF6wFWeyk4yOWhSJetOstFYE"/>
+</div>
+</div>
+</section>
+<!-- Accent Section 2: Mint Green -->
+<section class="mint-gradient py-[80px] my-section-padding">
+<div class="max-w-[1200px] mx-auto px-container-mobile md:px-grid-gap flex flex-col md:flex-row-reverse items-center justify-between gap-stack-xl">
+<div class="md:w-1/2">
+<h2 class="text-[40px] md:text-[56px] font-black text-on-background leading-tight mb-stack-lg">
+                        Built for Performance
+                    </h2>
+<p class="font-emphasis text-emphasis text-on-tertiary-fixed-variant mb-stack-xl">
+                        Aesthetics meet engineering. Every project we undertake is optimized for speed, accessibility, and seamless interaction across all devices.
+                    </p>
+<div class="flex gap-stack-md">
+<div class="flex items-center gap-stack-sm">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">speed</span>
+<span class="font-h1 text-h1">99+ PageSpeed</span>
+</div>
+</div>
+</div>
+<div class="md:w-1/2">
+<img class="rounded-xl shadow-xl w-full h-[400px] object-cover" data-alt="A close-up shot of a high-resolution monitor displaying clean, well-indented source code with syntax highlighting in soft greens and blues. The lighting is low and focused, with a subtle minty green ambient glow reflecting off the sleek dark surfaces of the workstation. The overall aesthetic is one of precision, technical excellence, and modern engineering." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXqCszGr0Xf7MXRDnxNYmcHk4ovBI4jfY3jWL6EmR2xZksHjuI4byJ3V9gNFAMVqod1q48KbxY883zmsAnlHAD9E4YGVeMeFrEjEljXtYuDzlAafGVmRpw7dApxZJGrLYYakGPr4yJw9w_O8QQ6j96F9zVyLVHoVa6vzCQsnCV_vKo6hA2hNqJwu30a22tMzhsANNBVy4OHSWfFKgnNgdV-k9wt01AJB1Yf4DsFNG4nHddAVHKDrfX6mopV4WA7ml08SK5CnPc8iA"/>
+</div>
+</div>
+</section>
+<!-- Final CTA Section -->
+<section class="max-w-[1200px] mx-auto px-container-mobile md:px-grid-gap py-[100px] text-center">
+<h2 class="text-[40px] md:text-[64px] font-black text-on-background mb-stack-lg">Let's work together</h2>
+<p class="font-h2 text-h2 text-outline mb-stack-xl">Available for select projects starting Q4 2024.</p>
+<a class="text-[32px] md:text-[48px] font-bold text-primary hover:underline transition-all" href="mailto:hello@studio.com">hello@studio.com</a>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="bg-surface-container dark:bg-surface-dim border-t border-outline-variant">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-[1200px] mx-auto py-section-padding px-container-mobile">
+<div class="font-h2 text-h2 font-black text-on-surface mb-stack-lg md:mb-0">STUDIO</div>
+<div class="flex space-x-stack-lg mb-stack-lg md:mb-0">
+<a class="font-caption text-caption text-on-surface-variant dark:text-outline hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#">Instagram</a>
+<a class="font-caption text-caption text-on-surface-variant dark:text-outline hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#">LinkedIn</a>
+<a class="font-caption text-caption text-on-surface-variant dark:text-outline hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#">Dribbble</a>
+<a class="font-caption text-caption text-on-surface-variant dark:text-outline hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#">Twitter</a>
+</div>
+<div class="font-caption text-caption text-on-surface-variant dark:text-outline">
+                © 2024 Studio. All rights reserved.
+            </div>
+</div>
+</footer>
+</body></html>
